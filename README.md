@@ -20,7 +20,7 @@ Any/sheㅤ18<sup>yo</sup>ㅤButch<br>
    <br>
    pt's rocket <br>
     <a href="https://github.com/pt-hall-of-media" target="_blank"> ☆</a> <a href="https://github.com/pt-fashion" target="_blank"> ☆</a> <a href="https://github.com/ponychievements" target="_blank"> ☆</a> <a href="https://github.com/piddlesjet" target="_blank"> ☆</a> 
-   <a href="https://github.com/THE-TEMPIST" target="_blank"> ☆</a> <a href="https://github.com/pt-everypony" target="_blank"> ☆</a></a> <a href="https://github.com/bug-town" target="_blank"> ☆</a> <a href="https://github.com/Knox-Event" target="_blank"> ☆</a> </sub><br>
+   <a href="https://github.com/THE-TEMPIST" target="_blank"> ☆</a> <a href="https://github.com/pt-everypony" target="_blank"> ☆</a></a> <a href="https://github.com/bug-town" target="_blank"> ☆</a> <a href="https://github.com/Knox-Event" target="_blank"> <a href="https://github.com/bug-town" target="_blank"> ☆</a> <a href="https://github.com/pony-town-nominations" target="_blank">☆</a> </sub><br>
 <sub> ──────────────</sub>
 <details>         
 <summary></summary> 
