@@ -1,6 +1,5 @@
 <div align="center">
-🛦🛦🛦  nya ill add a pic again laterrrr<br>
-  rocket irl by da way
+hi
   <table>
     <tr>
       <td>
