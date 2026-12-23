@@ -8,7 +8,7 @@ Call me <b>Rocket</b>. <br>
 <sup>(or <b>nuke, jet, rocks</b>, captain, sci.) </sup> <br>
 Any/sheㅤ18<sup>yo</sup>ㅤButch<br>
 
-<sub><a href="https://fluffle.cc/implode" target="_blank">pt info</a>ㅤ<a href="https://rocket.atabook.org/" target="_blank">‎新book</a>ㅤ<a href="https://fluxiophurnia.straw.page/" target="_blank">wip straw</a></sub> 
+<sub><a href="https://fluffle.cc/implode" target="_blank">pt info</a>ㅤ<a href="https://rocket.atabook.org/" target="_blank">‎新book</a>ㅤ<a href="boo wip" target="_blank">wip straw</a></sub> 
   <br>
 <details>         
 <summary></summary> 
